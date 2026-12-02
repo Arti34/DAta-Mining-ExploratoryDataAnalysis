@@ -52,7 +52,7 @@ ChatGPT acted as the analysis agent during the conversation: it inspected real p
 3. For the lecture-specific Part 2 tool, follow the prompts in the Gemini setup notebook. A valid API key is needed only for the optional API route. Never commit keys.
 4. The optional GitHub Actions workflow can be run manually from Actions. It attempts AutoViML and writes executed results as an artifact. The workflow has not been live-tested. Use the actual saved local outputs for review now.
 
-## YouTube walkthroughs (pending recording and upload)
+## YouTube walkthroughs:
 - Part 1 - code and user journey: https://youtu.be/EdMKg6K4ZtM
 - Part 2 - code and user journey: https://youtu.be/EdMKg6K4ZtM
 
