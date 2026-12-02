@@ -53,10 +53,8 @@ ChatGPT acted as the analysis agent during the conversation: it inspected real p
 4. The optional GitHub Actions workflow can be run manually from Actions. It attempts AutoViML and writes executed results as an artifact. The workflow has not been live-tested. Use the actual saved local outputs for review now.
 
 ## YouTube walkthroughs (pending recording and upload)
-- Part 1 - code and user journey: TODO_PASTE_PART1_YOUTUBE_URL
-- Part 2 - code and user journey: TODO_PASTE_PART2_YOUTUBE_URL
-
-The [video scripts](docs/VIDEO_SCRIPTS.md) contain the real numeric findings. Replace the placeholders only with actual published video links. No videos or GitHub repository have been published by the assistant.
+- Part 1 - code and user journey: https://youtu.be/EdMKg6K4ZtM
+- Part 2 - code and user journey: https://youtu.be/EdMKg6K4ZtM
 
 ## References
 - [NYC Airbnb Open Data - Kaggle](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data)
