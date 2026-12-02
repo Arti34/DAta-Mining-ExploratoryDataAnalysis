@@ -1,0 +1,178 @@
+feature,mutual_information
+room_type_Entire home/apt,0.2922511600253874
+room_type_Private room,0.25612931001313965
+calculated_host_listings_count,0.16269271442479472
+longitude,0.15975425722130066
+latitude,0.12313570382957817
+neighbourhood_group_Manhattan,0.07571831457821476
+log_minimum_nights,0.05449437003382762
+minimum_nights,0.04819832701940996
+availability_365,0.03350577967569457
+neighbourhood_Midtown,0.02560551835271241
+neighbourhood_group_Brooklyn,0.024428607410132308
+number_of_reviews,0.024101716174417476
+name_length,0.02347429678231805
+neighbourhood_group_Queens,0.02244704910479811
+room_type_Shared room,0.02232301988136376
+days_since_review,0.02131392894319717
+has_review_date,0.01949797197926184
+neighbourhood_Financial District,0.016614877686496943
+reviews_per_month,0.01623081678706395
+neighbourhood_Bushwick,0.015613597527031065
+neighbourhood_Harlem,0.01329722416142598
+neighbourhood_Hell's Kitchen,0.010425597135287124
+neighbourhood_Upper East Side,0.010260117320460171
+neighbourhood_West Village,0.010084832471771055
+neighbourhood_group_Bronx,0.009962370890735706
+neighbourhood_Port Morris,0.009924766554378017
+stay_bucket_1,0.00972141937333637
+neighbourhood_Edenwald,0.009646818627409903
+neighbourhood_Laurelton,0.00956442582919026
+neighbourhood_Flushing,0.009466847670751566
+stay_bucket_8-30,0.009091924275490548
+neighbourhood_Theater District,0.008908136969995706
+neighbourhood_Tribeca,0.008810344457239605
+neighbourhood_Bedford-Stuyvesant,0.008634689253599337
+neighbourhood_Richmond Hill,0.008617123810194638
+neighbourhood_Upper West Side,0.008566794591133853
+neighbourhood_Greenwich Village,0.008199942294046192
+neighbourhood_Two Bridges,0.008168781917123003
+neighbourhood_Inwood,0.007602290444912896
+neighbourhood_Rego Park,0.007464426615965358
+neighbourhood_DUMBO,0.007207654480779535
+neighbourhood_Prospect-Lefferts Gardens,0.007188385183582557
+neighbourhood_Borough Park,0.007032415168604977
+neighbourhood_Williamsburg,0.00700404637462082
+neighbourhood_Ridgewood,0.006870448308425647
+neighbourhood_SoHo,0.006863375855230114
+neighbourhood_Briarwood,0.006769623431427618
+neighbourhood_Rosedale,0.006739956359720356
+neighbourhood_Carroll Gardens,0.006183309860388064
+neighbourhood_Chelsea,0.005681738189344365
+neighbourhood_Sunset Park,0.005627224070904102
+neighbourhood_Fresh Meadows,0.005501636598468362
+neighbourhood_Bay Ridge,0.005222488404219128
+neighbourhood_East Village,0.004906067469047759
+neighbourhood_Glendale,0.004876323184698883
+neighbourhood_Fort Greene,0.004867480144495673
+neighbourhood_Flatbush,0.004769654862753825
+neighbourhood_Jamaica Estates,0.004744626356602222
+neighbourhood_Cypress Hills,0.004736762132424577
+neighbourhood_Hollis,0.004687587500083357
+neighbourhood_East New York,0.004557239790820677
+neighbourhood_Sheepshead Bay,0.004444227367371045
+neighbourhood_Kew Gardens,0.00425273366494805
+neighbourhood_Fordham,0.003990487541464471
+neighbourhood_Vinegar Hill,0.003861035374906674
+neighbourhood_Pelham Gardens,0.003785140524975361
+neighbourhood_Midwood,0.003783172429553616
+neighbourhood_Greenpoint,0.00373136934852214
+neighbourhood_Jackson Heights,0.003720183780847819
+neighbourhood_Brighton Beach,0.0036939406124201213
+neighbourhood_group_Staten Island,0.003686528563894509
+neighbourhood_Flatiron District,0.0034916115074126175
+neighbourhood_Murray Hill,0.0034445476689275445
+neighbourhood_Fieldston,0.003419618411736991
+neighbourhood_Williamsbridge,0.0033575796780120903
+neighbourhood_South Ozone Park,0.0032903291509192023
+neighbourhood_Maspeth,0.0032295856473210094
+neighbourhood_Woodside,0.00314085733546543
+neighbourhood_Soundview,0.003137041591916301
+neighbourhood_Arverne,0.0029710036183381305
+neighbourhood_Bayswater,0.002967550202829461
+neighbourhood_Brownsville,0.0029484826658516816
+neighbourhood_Red Hook,0.0029434553152842824
+neighbourhood_Bronxdale,0.0028206130484731418
+neighbourhood_Rockaway Beach,0.002812203161254967
+neighbourhood_Concourse Village,0.0027220611055307486
+neighbourhood_Bensonhurst,0.0027150076667483702
+neighbourhood_Arrochar,0.002708585699402466
+neighbourhood_Park Slope,0.0025065514132287525
+neighbourhood_Nolita,0.0024532916279360606
+neighbourhood_Corona,0.0024196328017058732
+neighbourhood_Astoria,0.0024146282220924853
+neighbourhood_Prospect Heights,0.002325199576936221
+neighbourhood_East Harlem,0.002321484959765918
+neighbourhood_Cobble Hill,0.0021423532906164056
+neighbourhood_Canarsie,0.0021366101207891397
+neighbourhood_Far Rockaway,0.0020412819249364667
+neighbourhood_West Brighton,0.0017908832844013567
+neighbourhood_NoHo,0.0017530758758965703
+neighbourhood_Kips Bay,0.0017198431220584176
+neighbourhood_Roosevelt Island,0.0014965918365432707
+neighbourhood_Cambria Heights,0.0013815564967334382
+neighbourhood_Washington Heights,0.0013585933407171957
+neighbourhood_Elmhurst,0.001090745231385526
+neighbourhood_Long Island City,0.001077730178377756
+neighbourhood_Woodhaven,0.001048965864035356
+stay_bucket_2-3,0.0009648117342622164
+neighbourhood_Chinatown,0.0009048965493172467
+neighbourhood_Battery Park City,0.0008813717326150439
+neighbourhood_Randall Manor,0.0008075097881219406
+neighbourhood_Bayside,0.0007050402819683832
+neighbourhood_Navy Yard,0.0005325968580205398
+neighbourhood_Clason Point,0.0005286871633471968
+neighbourhood_Gowanus,0.0004047852917055117
+neighbourhood_Columbia St,0.0003570103955423676
+neighbourhood_Kew Gardens Hills,0.00033968854797450376
+neighbourhood_Mott Haven,0.0002832140207931211
+neighbourhood_Middle Village,0.00021650590280586357
+neighbourhood_infrequent_sklearn,0.00018962213846807074
+neighbourhood_Sunnyside,0.00011945467973140111
+neighbourhood_Throgs Neck,4.214509380906506e-05
+neighbourhood_Bath Beach,0.0
+neighbourhood_Bellerose,0.0
+neighbourhood_Allerton,0.0
+neighbourhood_Claremont Village,0.0
+neighbourhood_City Island,0.0
+neighbourhood_Brooklyn Heights,0.0
+neighbourhood_Belmont,0.0
+neighbourhood_Boerum Hill,0.0
+neighbourhood_College Point,0.0
+neighbourhood_Clinton Hill,0.0
+neighbourhood_Civic Center,0.0
+neighbourhood_Ditmars Steinway,0.0
+neighbourhood_East Flatbush,0.0
+neighbourhood_Concord,0.0
+neighbourhood_Coney Island,0.0
+neighbourhood_Crown Heights,0.0
+neighbourhood_Eastchester,0.0
+neighbourhood_Flatlands,0.0
+neighbourhood_Downtown Brooklyn,0.0
+neighbourhood_East Elmhurst,0.0
+neighbourhood_Concourse,0.0
+neighbourhood_Howard Beach,0.0
+neighbourhood_Forest Hills,0.0
+neighbourhood_Fort Hamilton,0.0
+neighbourhood_Morris Park,0.0
+neighbourhood_Morris Heights,0.0
+neighbourhood_Morningside Heights,0.0
+neighbourhood_Lower East Side,0.0
+neighbourhood_Little Italy,0.0
+neighbourhood_Kingsbridge,0.0
+neighbourhood_Longwood,0.0
+neighbourhood_Kensington,0.0
+neighbourhood_Hunts Point,0.0
+neighbourhood_Highbridge,0.0
+neighbourhood_Gramercy,0.0
+neighbourhood_Gravesend,0.0
+neighbourhood_Jamaica,0.0
+neighbourhood_Norwood,0.0
+neighbourhood_Mount Hope,0.0
+neighbourhood_Queens Village,0.0
+neighbourhood_St. Albans,0.0
+neighbourhood_Springfield Gardens,0.0
+neighbourhood_South Slope,0.0
+neighbourhood_Schuylerville,0.0
+neighbourhood_Ozone Park,0.0
+neighbourhood_Parkchester,0.0
+neighbourhood_Pelham Bay,0.0
+neighbourhood_Stapleton,0.0
+neighbourhood_Wakefield,0.0
+neighbourhood_University Heights,0.0
+neighbourhood_St. George,0.0
+neighbourhood_Tompkinsville,0.0
+neighbourhood_Stuyvesant Town,0.0
+neighbourhood_Windsor Terrace,0.0
+stay_bucket_31+,0.0
+stay_bucket_4-7,0.0

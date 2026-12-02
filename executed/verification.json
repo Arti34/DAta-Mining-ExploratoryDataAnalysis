@@ -1,0 +1,47 @@
+{
+  "mode": "REAL KAGGLE CSV FILES (user supplied when available)",
+  "notebooks": [
+    {
+      "notebook": "part1/01_airbnb_tabular.ipynb",
+      "executed_code_cells": 14,
+      "conventional_models": 6,
+      "autoviml_models": 0,
+      "prediction_rows": 7333,
+      "charts": 9,
+      "automl_status": "NOT COMPLETE - AutoViML not verified",
+      "inline_charts": 9,
+      "execution": "PASS",
+      "seconds": 103.99
+    },
+    {
+      "notebook": "part1/02_delhi_weather_timeseries.ipynb",
+      "executed_code_cells": 16,
+      "conventional_models": 7,
+      "autoviml_models": 0,
+      "prediction_rows": 114,
+      "charts": 11,
+      "automl_status": "NOT COMPLETE - AutoViML not verified",
+      "inline_charts": 11,
+      "execution": "PASS",
+      "seconds": 13.11
+    },
+    {
+      "notebook": "part2/03_agentic_eda.ipynb",
+      "executed_code_cells": 5,
+      "agent_status": "SETUP ONLY - live agent not tested",
+      "inline_charts": 0,
+      "execution": "PASS",
+      "seconds": 3.4
+    }
+  ],
+  "all_notebook_kernels_passed": true,
+  "all_assignment_requirements_verified": false,
+  "chatgpt_agent_alternative": {
+    "execution": "PASS",
+    "notebook": "part2/04_chatgpt_agent_eda_executed.ipynb",
+    "code_cells": 6,
+    "verified_claims": 7,
+    "live_gemini": false,
+    "note": "Actual conversational ChatGPT-assisted tool analysis; saved notebook replays the analysis. Instructor acceptance of alternative not confirmed."
+  }
+}

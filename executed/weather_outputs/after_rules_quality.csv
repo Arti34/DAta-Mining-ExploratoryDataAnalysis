@@ -1,0 +1,6 @@
+,type,missing,missing_pct,unique
+meantemp,float64,0,0.0,670
+humidity,float64,0,0.0,977
+wind_speed,float64,0,0.0,803
+meanpressure,float64,8,0.51,671
+source,object,0,0.0,2

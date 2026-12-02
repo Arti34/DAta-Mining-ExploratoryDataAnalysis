@@ -1,0 +1,8 @@
+,observed,agent_claim,matches
+airbnb_rows,48895.0,48895.0,True
+review_missing_and_zero,10052.0,10052.0,True
+zero_prices,11.0,11.0,True
+historical_pressure_flags,7.0,7.0,True
+test_pressure_flags,1.0,1.0,True
+overlap_days,1.0,1.0,True
+lag1_corr,0.9741,0.9741,True
