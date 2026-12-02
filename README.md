@@ -46,12 +46,6 @@ ChatGPT acted as the analysis agent during the conversation: it inspected real p
 - Model comparisons: median baseline, Ridge, Random Forest, gradient boosting, ablations, weather persistence. AutoViML linear, Random Forest and XGBoost code is included but unexecuted.
 - Agent-assisted EDA and validation of real evidence.
 
-## Reproduce in Colab or locally (optional for viewing saved results)
-1. Download the source CSVs from the Kaggle links below. Put them in `data/` locally or upload to the Colab Files panel. The original CSVs are not bundled for redistribution; the notebooks already contain real-data outputs. Part 1 and Gemini setup also have download fallbacks.
-2. Open the Part 1 notebooks using Google Colab or Jupyter. Use Python with pandas, NumPy, matplotlib, seaborn, scikit-learn, threadpoolctl and IPython. Run all cells. AutoViML requires additional packages; the notebook attempts an isolated Python 3.12 install and reports actual success or failure.
-3. For the lecture-specific Part 2 tool, follow the prompts in the Gemini setup notebook. A valid API key is needed only for the optional API route. Never commit keys.
-4. The optional GitHub Actions workflow can be run manually from Actions. It attempts AutoViML and writes executed results as an artifact. The workflow has not been live-tested. Use the actual saved local outputs for review now.
-
 ## YouTube walkthroughs:
 - Part 1 - code and user journey: https://youtu.be/EdMKg6K4ZtM
 - Part 2 - code and user journey: https://youtu.be/EdMKg6K4ZtM
